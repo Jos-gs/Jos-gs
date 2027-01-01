@@ -1,0 +1,19 @@
+PERFIL GITHUB — JOS-GS | RED NEURONAL ANIMADA
+
+1. Descomprime el ZIP.
+2. Entra a https://github.com/Jos-gs/Jos-gs con tu cuenta.
+3. Sube README.md y la carpeta assets/ completa a la raíz del repositorio.
+   Si ya tenías el perfil anterior, reemplaza los archivos que coincidan
+   y agrega banner.gif.
+4. Guarda los cambios (Commit changes).
+5. Abre https://github.com/Jos-gs para comprobar el resultado.
+
+El banner.gif se reproduce en bucle y no requiere JavaScript ni GitHub
+Actions. banner.png es una alternativa estática: si deseas usarla, cambia
+la ruta ./assets/banner.gif por ./assets/banner.png en el README.
+workstation.png contiene la ilustración del escritorio en rojo.
+
+Las estadísticas, los iconos, los trofeos y la escritura animada se sirven
+desde servicios de terceros. Pueden variar, actualizarse con retraso o
+fallar temporalmente; los iconos de tecnologías conservan sus colores de marca.
+El correo público conservado es gonsianjoss@gmail.com.
